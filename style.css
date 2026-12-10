@@ -1,0 +1,558 @@
+
+/* =====================================
+   EVERYTHING'S NOT O.K.
+   Main stylesheet
+===================================== */
+
+/* 1. DESIGN VARIABLES */
+
+:root {
+    --color-navy: #101c2b;
+    --color-dark: #08111c;
+    --color-blue: #243f59;
+    --color-ice: #dceaf2;
+    --color-white: #ffffff;
+    --color-red: #b74b4b;
+    --color-gray: #697681;
+    --color-light: #f3f6f8;
+
+    --font-heading: 'Barlow Condensed', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --space-small: 1rem;
+    --space-medium: 2rem;
+    --space-large: 5rem;
+
+    --content-width: 1100px;
+}
+
+/* 2. GENERAL STYLING */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-navy);
+    background: var(--color-white);
+    line-height: 1.8;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+a {
+    color: var(--color-red);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--color-red);
+    outline-offset: 4px;
+}
+
+.section-label {
+    color: var(--color-red);
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    margin-bottom: 1.5rem;
+}
+
+.section-intro {
+    max-width: 750px;
+    color: var(--color-gray);
+    margin-bottom: 3rem;
+}
+
+.small-note,
+.source-note,
+.photo-caption {
+    font-size: 0.8rem;
+    color: var(--color-gray);
+}
+
+.source-note {
+    margin-top: 1rem;
+}
+
+/* 3. NAVIGATION */
+
+.navbar {
+    background: rgba(8, 17, 28, 0.96);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: var(--color-white) !important;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-left: 1rem;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: var(--color-ice) !important;
+}
+
+/* 4. HERO / TOPPER */
+
+.hero {
+    min-height: 90vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(8, 17, 28, 0.5),
+                        rgba(8, 17, 28, 0.85)),
+        url("images/hockey-action.jpg") center/cover no-repeat;
+    color: var(--color-white);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 17, 28, 0.85),
+        rgba(8, 17, 28, 0.15)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 5rem;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--color-ice);
+}
+
+.hero h1 {
+    font-size: clamp(5rem, 12vw, 10rem);
+    font-weight: 800;
+    line-height: 0.85;
+    margin: 2rem 0;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    max-width: 500px;
+}
+
+.hero-credit {
+    font-size: 0.85rem;
+    color: var(--color-ice);
+    margin-top: 1.5rem;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 15px 28px;
+    background: var(--color-red);
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: var(--color-white);
+    color: var(--color-navy);
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 20px;
+    right: 5%;
+    font-size: 0.75rem;
+    color: var(--color-white);
+    z-index: 2;
+}
+
+/* 5. STORY SECTIONS */
+
+.intro-section {
+    padding: var(--space-large) 0;
+}
+
+.content-section {
+    padding: var(--space-large) 0;
+}
+
+.light-section {
+    background: var(--color-light);
+}
+
+.dark-section {
+    background: var(--color-navy);
+    color: var(--color-white);
+}
+
+.dark-section .section-intro {
+    color: var(--color-ice);
+}
+
+.content-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.photo-section {
+    width: 100%;
+    background: var(--color-dark);
+}
+
+.photo-section img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-caption {
+    background: var(--color-dark);
+    color: var(--color-ice);
+    padding: 12px 5%;
+    margin: 0;
+}
+
+/* 6. PULL QUOTE */
+
+.quote-section {
+    padding: 6rem 1rem;
+    background: var(--color-blue);
+    text-align: center;
+    color: var(--color-white);
+}
+
+.quote-label {
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    color: var(--color-ice);
+}
+
+.quote-section blockquote {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    max-width: 900px;
+    margin: 2rem auto;
+    line-height: 1.1;
+}
+
+.quote-credit {
+    font-size: 0.9rem;
+    color: var(--color-ice);
+}
+
+/* 7. INFORMATION CARDS */
+
+.info-card {
+    background: var(--color-white);
+    border-top: 4px solid var(--color-red);
+    padding: 2rem;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.info-card h3 {
+    margin: 1.5rem 0;
+}
+
+.card-number {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--color-red);
+}
+
+/* 8. INTERACTIVE TIMELINE */
+
+.timeline-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 3rem 0 2rem;
+}
+
+.timeline-tab {
+    padding: 12px 22px;
+    background: transparent;
+    border: 1px solid var(--color-ice);
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.timeline-tab:hover,
+.timeline-tab.active {
+    background: var(--color-red);
+    border-color: var(--color-red);
+}
+
+.timeline-panel {
+    border-left: 4px solid var(--color-red);
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.06);
+    max-width: 850px;
+    min-height: 230px;
+}
+
+.timeline-date {
+    color: var(--color-ice);
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.timeline-panel h3 {
+    font-size: 2.5rem;
+    margin: 1rem 0;
+}
+
+.timeline-source {
+    font-size: 0.8rem;
+    color: var(--color-ice);
+    margin-top: 1.5rem;
+}
+
+/* 9. DATA VISUALIZATIONS */
+
+.visualization-block {
+    margin: 4rem 0;
+}
+
+.visualization-block h3 {
+    margin-bottom: 1rem;
+}
+
+.datawrapper-container {
+    width: 100%;
+    position: relative;
+    margin-top: 2rem;
+    overflow: hidden;
+}
+
+.datawrapper-container iframe {
+    width: 100%;
+    min-height: 500px;
+    border: 0;
+}
+
+/* 10. QUESTIONS AND LISTS */
+
+.question-list {
+    padding-left: 1.5rem;
+    margin-top: 2rem;
+}
+
+.question-list li {
+    margin-bottom: 1rem;
+    padding-left: 0.5rem;
+}
+
+/* 11. CONCLUSION */
+
+.conclusion-section {
+    background: var(--color-dark);
+    color: var(--color-white);
+    padding: 7rem 0;
+}
+
+.conclusion-section p {
+    max-width: 750px;
+}
+
+.closing-line {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--color-red);
+    margin-top: 3rem;
+}
+
+/* 12. SOURCES */
+
+.sources-section {
+    padding: 5rem 0;
+    background: var(--color-light);
+}
+
+.sources-section ul {
+    padding-left: 1.5rem;
+}
+
+.sources-section li {
+    margin: 1rem 0;
+}
+
+.sources-section a {
+    color: var(--color-blue);
+}
+
+/* 13. FOOTER */
+
+footer {
+    background: var(--color-dark);
+    color: var(--color-white);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+footer h3 {
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: var(--color-ice);
+    font-size: 0.9rem;
+}
+
+.footer-credit {
+    margin-top: 2rem;
+}
+
+.back-top {
+    display: inline-block;
+    margin-top: 2rem;
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* 14. RESPONSIVE DESIGN */
+
+/* Mobile: under 768px */
+@media (max-width: 767px) {
+
+    .hero {
+        min-height: 85vh;
+    }
+
+    .hero h1 {
+        font-size: 5rem;
+    }
+
+    .hero-caption {
+        display: none;
+    }
+
+    .content-section,
+    .intro-section {
+        padding: 4rem 0;
+    }
+
+    .photo-section img {
+        height: 300px;
+    }
+
+    .content-image {
+        height: 300px;
+    }
+
+    .timeline-tabs {
+        flex-direction: column;
+    }
+
+    .timeline-tab {
+        width: 100%;
+    }
+
+    .datawrapper-container iframe {
+        min-height: 450px;
+    }
+}
+
+/* Tablet: 768px - 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .hero h1 {
+        font-size: 7rem;
+    }
+
+    .content-image {
+        height: 350px;
+    }
+
+    .photo-section img {
+        height: 400px;
+    }
+}
+
+/* Small desktop: 992px - 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .hero h1 {
+        font-size: 8rem;
+    }
+
+    .content-image {
+        height: 400px;
+    }
+}
+
+/* Large desktop: 1200px and above */
+@media (min-width: 1200px) {
+
+    .hero h1 {
+        font-size: 10rem;
+    }
+
+    .container {
+        max-width: var(--content-width);
+    }
+}
+
+/* 15. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
