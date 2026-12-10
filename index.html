@@ -1,82 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
 
-<!-- DATA VISUALIZATIONS -->
-<section class="content-section" id="data">
-    <div class="container">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <p class="section-label">05 / THE NUMBERS</p>
+    <title>Everything's Not O.K. | Beyond the Game</title>
 
-        <h2>BEYOND INDIVIDUAL STORIES</h2>
+    <meta name="description" content="A multimedia sports journalism feature exploring concussions and hockey player safety.">
 
-        <p class="section-intro">
-            Individual experiences like Boynton's are part of a broader
-            conversation about head injuries in professional sports.
-        </p>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        <!-- CHART ONE -->
-        <article class="visualization-block">
-            <span class="visual-number">01</span>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-            <h3>CONCUSSIONS IN PROFESSIONAL HOCKEY</h3>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">BEYOND THE GAME</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#story">THE STORY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#science">THE SCIENCE</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#safety">PLAYER SAFETY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#data">THE NUMBERS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sources">SOURCES</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+        <header class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <p class="eyebrow">SPORTS · HEALTH · INVESTIGATIVE FEATURE</p>
+
+                <h1>EVERYTHING'S<br>NOT O.K.</h1>
+
+                <div class="hero-line"></div>
+
+                <p class="hero-subtitle">
+                    The hidden cost of head injuries in professional hockey.
+                </p>
+
+                <p class="hero-credit">
+                    Inspired by former NHL player Nick Boynton.
+                </p>
+
+                <a href="#story" class="main-button">
+                    EXPLORE THE STORY ↓
+                </a>
+            </div>
+        </header>
+
+        <!-- STORY -->
+        <section class="intro-section" id="story">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+
+                        <p class="section-label">01 / THE STORY</p>
+
+                        <h2>THE GAME DOESN'T END WHEN THE FINAL HORN SOUNDS.</h2>
+
+                        <p class="lead">
+                            Professional hockey is celebrated for its speed,
+                            physicality, and toughness. But behind the excitement
+                            of the game is a reality that often receives less
+                            attention: the lasting consequences of repeated
+                            head injuries.
+                        </p>
+
+                        <p>
+                            Former NHL player Nick Boynton shares his experiences
+                            with head trauma, depression, and the lasting effects
+                            of injuries sustained throughout his hockey career.
+                        </p>
+
+                        <p>
+                            His story challenges the perception that professional
+                            athletes are always healthy, strong, and able to
+                            overcome physical pain. It also raises important
+                            questions about how professional hockey protects
+                            its players.
+                        </p>
+
+                        <p>
+                            Boynton's experience makes an important point:
+                            an athlete's health deserves attention even after
+                            their playing career comes to an end.
+                        </p>
+
+                        <a class="source-link"
+                           href="https://www.theplayerstribune.com/articles/nick-boynton-everythings-not-ok"
+                           target="_blank" rel="noopener noreferrer">
+                            READ THE ORIGINAL STORY ↗
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHOTO ONE -->
+        <section class="photo-section">
+            <img src="./hockey-action.jpg"
+                 alt="Professional ice hockey players competing during a game.">
+
+            <p class="photo-caption">
+                The physical demands of professional hockey can have consequences beyond the rink.
+                <span>Photo: Add photographer and source.</span>
+            </p>
+        </section>
+
+        <!-- PERSONAL STORY -->
+        <section class="content-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+                        <p class="section-label">02 / BEYOND THE ICE</p>
+
+                        <h2>THE INVISIBLE INJURY</h2>
+
+                        <p>
+                            A hockey injury is not always visible. While broken
+                            bones and other physical injuries can be immediately
+                            recognized, the effects of a concussion may continue
+                            long after a player returns to competition.
+                        </p>
+
+                        <p>
+                            Boynton's account brings attention to the emotional
+                            and psychological challenges that can accompany
+                            a history of head injuries.
+                        </p>
+
+                        <p>
+                            His experience also highlights why conversations
+                            about athlete health must include mental health,
+                            recovery, and support after retirement.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <img src="./hockey-locker-room.jpg"
+                             class="content-image"
+                             alt="An empty hockey locker room representing life after professional hockey.">
+
+                        <p class="photo-caption">
+                            Life after professional hockey can bring challenges beyond the playing career.
+                            <span>Photo: Add photographer and source.</span>
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PULL QUOTE -->
+        <section class="quote-section">
+            <div class="container">
+                <p class="quote-label">A STORY THAT GOES BEYOND HOCKEY</p>
+
+                <blockquote>"Everything's Not O.K."</blockquote>
+
+                <p class="quote-credit">
+                    — Nick Boynton, The Players' Tribune
+                </p>
+            </div>
+        </section>
+
+        <!-- SCIENCE -->
+        <section class="content-section light-section" id="science">
+            <div class="container">
+
+                <p class="section-label">03 / UNDERSTANDING THE SCIENCE</p>
+
+                <h2>WHAT HAPPENS TO THE BRAIN?</h2>
+
+                <p class="section-intro">
+                    Concussions are traumatic brain injuries that can affect
+                    how the brain functions. Repeated head impacts have become
+                    an important subject of research in professional sports.
+                </p>
+
+                <div class="row g-4 mt-3">
+
+                    <div class="col-md-4">
+                        <article class="info-card">
+                            <span class="card-number">01</span>
+                            <h3>CONCUSSIONS</h3>
+                            <p>
+                                A concussion is a type of traumatic brain injury.
+                                Symptoms can affect thinking, memory, balance,
+                                sleep, and mood.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="info-card">
+                            <span class="card-number">02</span>
+                            <h3>REPEATED IMPACTS</h3>
+                            <p>
+                                Researchers study the potential effects of
+                                repeated head impacts, including impacts that
+                                do not produce immediately recognized symptoms.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="info-card">
+                            <span class="card-number">03</span>
+                            <h3>CTE</h3>
+                            <p>
+                                Chronic traumatic encephalopathy (CTE) is a
+                                neurodegenerative disease associated with
+                                exposure to repetitive head impacts.
+                            </p>
+                        </article>
+                    </div>
+
+                </div>
+
+                <div class="row align-items-center g-5 mt-5">
+
+                    <div class="col-lg-6">
+                        <img src="./hockey-helmet.jpg"
+                             class="content-image"
+                             alt="Close-up photograph of a hockey helmet and protective equipment.">
+
+                        <p class="photo-caption">
+                            Protective equipment is one part of a larger conversation about player safety.
+                            <span>Photo: Add photographer and source.</span>
+                        </p>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <h3>THE COMPLEXITY OF CTE</h3>
+
+                        <p>
+                            CTE is associated with repeated exposure to head
+                            impacts. It can currently be definitively diagnosed
+                            only through examination of brain tissue after death.
+                        </p>
+
+                        <p>
+                            Researchers continue to investigate its causes,
+                            progression, symptoms, and relationship to other
+                            neurological and mental health conditions.
+                        </p>
+
+                        <p class="source-note">
+                            Research:
+                            <a href="https://www.ninds.nih.gov/health-information/disorders/chronic-traumatic-encephalopathy-cte"
+                               target="_blank" rel="noopener noreferrer">
+                                National Institute of Neurological Disorders and Stroke
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE TIMELINE -->
+        <section class="content-section dark-section" id="safety">
+            <div class="container">
+
+                <p class="section-label">04 / PLAYER SAFETY</p>
+
+                <h2>HOCKEY'S CHANGING APPROACH TO CONCUSSIONS</h2>
+
+                <p class="section-intro">
+                    Explore the development of concussion awareness and player safety.
+                    Add verified dates, policy changes, and reporting.
+                </p>
+
+                <div class="timeline-tabs" role="group"
+                     aria-label="Choose a historical period">
+
+                    <button class="timeline-tab active"
+                            data-year="early" aria-pressed="true">
+                        EARLIER YEARS
+                    </button>
+
+                    <button class="timeline-tab"
+                            data-year="2010s" aria-pressed="false">
+                        2010s
+                    </button>
+
+                    <button class="timeline-tab"
+                            data-year="today" aria-pressed="false">
+                        TODAY
+                    </button>
+
+                </div>
+
+                <article class="timeline-panel" aria-live="polite">
+
+                    <p class="timeline-date" id="timeline-date">
+                        EARLIER YEARS
+                    </p>
+
+                    <h3 id="timeline-title">A CULTURE OF TOUGHNESS</h3>
+
+                    <p id="timeline-description">
+                        Professional hockey has historically emphasized
+                        toughness and playing through physical pain.
+                        Research how attitudes toward head injuries
+                        and concussion recognition have changed.
+                    </p>
+
+                    <p class="timeline-source" id="timeline-source">
+                        Source: Add historical NHL policy or research citation.
+                    </p>
+
+                </article>
+            </div>
+        </section>
+
+        <!-- DATA VISUALIZATIONS -->
+        <section class="content-section" id="data">
+            <div class="container">
+
+                <p class="section-label">05 / THE NUMBERS</p>
+
+                <h2>BEYOND INDIVIDUAL STORIES</h2>
+
+                <p class="section-intro">
+                    Individual experiences like Boynton's are part of a broader
+                    conversation about head injuries in professional sports.
+                </p>
+
+                <!-- CHART ONE -->
+                <article class="visualization-block">
+
+                    <span class="visual-number">01</span>
+
+                    <h3>CONCUSSIONS IN PROFESSIONAL HOCKEY</h3>
+
+                    <p>
+                        Examine concussion trends over time using a verified
+                        dataset. Identify the reporting period and explain
+                        what the numbers measure.
+                    </p>
+
+                    <img
+                        src="./REPLACE_CHART_ONE.jpg"
+                        alt="Chart showing concussion trends in professional hockey."
+                        class="chart-image">
+
+                    <p class="source-note">
+                        Source: Add the original dataset, organization,
+                        reporting period, and chart credit.
+                    </p>
+
+                </article>
+
+                <!-- CHART TWO -->
+                <article class="visualization-block">
+
+                    <span class="visual-number">02</span>
+
+                    <h3>HEAD INJURIES ACROSS PROFESSIONAL SPORTS</h3>
+
+                    <p>
+                        Compare available concussion data across sports.
+                        Make sure definitions, time periods, and reporting
+                        methods are comparable.
+                    </p>
+
+                    <img
+                        src="./REPLACE_CHART_TWO.jpg"
+                        alt="Comparison of concussion data across professional sports."
+                        class="chart-image">
+
+                    <p class="source-note">
+                        Source: Add the original datasets and organizations.
+                    </p>
+
+                </article>
+
+                <!-- MAP -->
+                <article class="visualization-block">
+
+                    <span class="visual-number">03</span>
+
+                    <h3>THE GEOGRAPHY OF PROFESSIONAL HOCKEY</h3>
+
+                    <p>
+                        Explore the geographic locations of NHL teams
+                        throughout the United States and Canada.
+                    </p>
+
+                    <img
+                        src="./REPLACE_MAP.jpg"
+                        alt="Map showing NHL team locations across the United States and Canada."
+                        class="chart-image">
+
+                    <p class="source-note">
+                        Source: Add your geographic data source.
+                    </p>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PHOTO FOUR -->
+        <section class="photo-section">
+
+            <img src="./empty-rink.jpg"
+                 alt="An empty ice hockey rink viewed from the stands.">
+
+            <p class="photo-caption">
+                The game continues to evolve as researchers, athletes, and leagues examine player safety.
+                <span>Photo: Add photographer and source.</span>
+            </p>
+
+        </section>
+
+        <!-- CONCLUSION -->
+        <section class="conclusion-section">
+            <div class="container">
+
+                <p class="section-label">06 / THE BIGGER PICTURE</p>
+
+                <h2>THE GAME IS BIGGER THAN THE SCOREBOARD.</h2>
+
+                <p>
+                    Nick Boynton's story reminds readers that the consequences
+                    of professional sports can extend far beyond the final game.
+                    Behind every athlete is a person whose health and well-being
+                    deserve attention long after their playing career ends.
+                </p>
+
+                <p>
+                    As awareness of concussions and brain injuries continues
+                    to develop, the conversation about hockey must include
+                    not only the excitement of the game, but also the people
+                    who put their health on the line to play it.
+                </p>
+
+                <p class="closing-line">
+                    PLAYER SAFETY DOESN'T END WHEN THE GAME DOES.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- SOURCES -->
+        <section class="sources-section" id="sources">
+            <div class="container">
+
+                <p class="section-label">REPORTING & RESEARCH</p>
+
+                <h2>SOURCES & FURTHER READING</h2>
+
+                <ul>
+                    <li>
+                        <a href="https://www.theplayerstribune.com/articles/nick-boynton-everythings-not-ok"
+                           target="_blank" rel="noopener noreferrer">
+                            Nick Boynton — Everything's Not O.K., The Players' Tribune
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.ninds.nih.gov/health-information/disorders/chronic-traumatic-encephalopathy-cte"
+                           target="_blank" rel="noopener noreferrer">
+                            National Institute of Neurological Disorders and Stroke — CTE
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.cdc.gov/traumatic-brain-injury/"
+                           target="_blank" rel="noopener noreferrer">
+                            Centers for Disease Control and Prevention
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.nhl.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            National Hockey League
+                        </a>
+                    </li>
+                </ul>
+
+                <p class="source-note">
+                    Add all additional reporting, data sources, interviews,
+                    and photograph credits before publication.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <h3>BEYOND THE GAME</h3>
 
             <p>
-                Examine concussion trends over time using a verified
-                dataset. Identify the reporting period and explain
-                what the numbers measure.
+                A multimedia sports journalism project exploring concussion
+                awareness and player safety in professional hockey.
             </p>
 
-            <img
-                src="./REPLACE_CHART_ONE.jpg"
-                alt="Chart showing concussion trends in professional hockey."
-                class="chart-image">
-
-            <p class="source-note">
-                Source: Add the original dataset, organization,
-                reporting period, and chart credit.
-            </p>
-        </article>
-
-        <!-- CHART TWO -->
-        <article class="visualization-block">
-            <span class="visual-number">02</span>
-
-            <h3>HEAD INJURIES ACROSS PROFESSIONAL SPORTS</h3>
-
-            <p>
-                Compare available concussion data across sports.
-                Make sure definitions, time periods, and reporting
-                methods are comparable.
+            <p class="footer-credit">
+                An independent multimedia journalism project inspired by Nick Boynton's story.
             </p>
 
-            <img
-                src="./REPLACE_CHART_TWO.jpg"
-                alt="Comparison of concussion data across professional sports."
-                class="chart-image">
+            <a href="#home" class="back-top">BACK TO TOP ↑</a>
 
-            <p class="source-note">
-                Source: Add the original datasets and organizations.
-            </p>
-        </article>
+        </div>
+    </footer>
 
-        <!-- MAP -->
-        <article class="visualization-block">
-            <span class="visual-number">03</span>
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-            <h3>THE GEOGRAPHY OF PROFESSIONAL HOCKEY</h3>
+    <!-- CUSTOM JAVASCRIPT -->
+    <script src="./script.js"></script>
 
-            <p>
-                Explore the geographic locations of NHL teams
-                throughout the United States and Canada.
-            </p>
+</body>
+</html>
 
-            <img
-                src="./REPLACE_MAP.jpg"
-                alt="Map showing NHL team locations across the United States and Canada."
-                class="chart-image">
-
-            <p class="source-note">
-                Source: Add your geographic data source.
-            </p>
-        </article>
-
-    </div>
-</section>
