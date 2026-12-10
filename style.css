@@ -731,3 +731,10 @@ footer p {
     }
 
 }
+.chart-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px 0;
+    border-radius: 8px;
+}
